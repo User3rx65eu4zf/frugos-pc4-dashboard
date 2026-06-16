@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-06-16T09:50:14",
+  "symbol": "^IXIC",
+  "source": "Yahoo Finanzas",
+  "target_column": "Close",
+  "period_name": "post_crisis",
+  "start_date": "2009-01-01",
+  "period": "2009-01-02 a 2026-06-12",
+  "window_size": 30,
+  "epochs": 20,
+  "batch_size": 32,
+  "train_samples": 3050,
+  "val_samples": 654,
+  "test_samples": 654,
+  "metrics": {
+    "mae": 497.17462400850536,
+    "mse": 385035.83713958017,
+    "rmse": 620.5125600175875,
+    "mape": 2.480135334892723
+  },
+  "model_path": "models\\lstm_nasdaq_ixic.keras",
+  "scaler_path": "models\\nasdaq_ixic_scaler.joblib",
+  "preprocessing": "MinMaxScaler fit only on chronological training values",
+  "selected_experiment": {
+    "selection_rule": "min rmse, then min mape",
+    "source_results": "models\\experiments\\experiment_results.csv",
+    "source_model_path": "models\\experiments\\lstm_post_crisis_w30_e20_20260616_075130.keras",
+    "source_scaler_path": null,
+    "promotion_mode": "retrained production model because experiment scaler artifact was not available",
+    "period_name": "post_crisis",
+    "start_date": "2009-01-01",
+    "window_size": 30,
+    "epochs": 20,
+    "batch_size": 32,
+    "rmse": 671.6430273786307,
+    "mape": 2.628181816930945
+  }
+}

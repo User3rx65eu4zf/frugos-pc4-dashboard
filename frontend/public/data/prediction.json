@@ -1,0 +1,12 @@
+{
+  "ultimoCierre": 25888.8398,
+  "prediccion": 25150.2250,
+  "variacionPct": -2.8530,
+  "tendencia": "bajista",
+  "rmse": 620.5126,
+  "mape": 2.4801,
+  "ventana": 30,
+  "epocas": 20,
+  "batchSize": 32,
+  "fechaUltimoCierre": "2026-06-12"
+}

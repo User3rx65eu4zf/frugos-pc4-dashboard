@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Frontend dependencies/build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.output/
+frontend/.vinxi/
+frontend/.tanstack/
+frontend/.nitro/
+
+# Generated data and model artifacts
+data/raw/*.csv
+data/processed/*.csv
+data/predictions/*.csv
+models/*.keras
+models/*.joblib
+docs/experiments_log.csv
+
+# Local Streamlit runtime config
+.streamlit/credentials.toml
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

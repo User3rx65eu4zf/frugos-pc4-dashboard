@@ -1,0 +1,8 @@
+[
+  {"periodo":"full","rango":"1971-02-05 a 2026-06-12","ventana":60,"rmse":2667.0443,"mape":11.3901,"productivo":false},
+  {"periodo":"modern","rango":"2000-01-03 a 2026-06-12","ventana":60,"rmse":2547.6050,"mape":10.3277,"productivo":false},
+  {"periodo":"post_crisis","rango":"2009-01-02 a 2026-06-12","ventana":60,"rmse":760.8400,"mape":3.2168,"productivo":false},
+  {"periodo":"post_crisis","rango":"2009-01-02 a 2026-06-12","ventana":30,"rmse":671.6430,"mape":2.6282,"productivo":false},
+  {"periodo":"post_crisis","rango":"2009-01-02 a 2026-06-12","ventana":90,"rmse":723.7841,"mape":3.0760,"productivo":false},
+  {"periodo":"post_crisis (productivo)","rango":"2009-01-02 a 2026-06-12","ventana":30,"rmse":620.5126,"mape":2.4801,"productivo":true}
+]
